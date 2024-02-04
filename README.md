@@ -8,7 +8,7 @@ Anusa
 ## By \[Anusa Suwanwong\]
 
 The `mPOS` is an R package containing data examples and helpful tools
-for novel feature selection technique.
+for a novel feature selection technique.
 
 - [Overview](#overview)
 - [System Requirements](#system-requirements)
