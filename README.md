@@ -40,7 +40,7 @@ Most common devices should have no trouble installing and using the
 The `mPOS` R package is supported for *Windows*, and *macOS*. The
 package has been tested in R under the following systems: 
 + macOS:Moterey 10.14.6 (R 4.2.3)
-> + Windows: 10 (R 3.6.3)
++ Windows: 10 (R )
 
 # Installation Guide
 
@@ -59,7 +59,7 @@ devtools::install_github("Anusa2022/ds")
 
 ## R Dependencies
 
-This software requires `R (>= 3.5.0)`. It could be necessary for you to
+This software requires `R (>= )`. It could be necessary for you to
 install the most recent R version [from
 here](https://cloud.r-project.org/) if your device does indeed have an
 older version of R installed.
