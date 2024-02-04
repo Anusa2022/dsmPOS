@@ -40,7 +40,7 @@ Most common devices should have no trouble installing and using the
 The `mPOS` R package is supported for *Windows*, and *macOS*. The
 package has been tested in R under the following systems: 
 + macOS:Moterey 10.14.6 (R 4.2.3)
-+ + Windows: 10 (R 3.6.3)
++ Windows: 10 (R 3.6.3)
 
 # Installation Guide
 
