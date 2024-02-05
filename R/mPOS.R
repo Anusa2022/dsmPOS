@@ -8,23 +8,38 @@
 #' @param y a factor of the class labels
 #' @param alpha the confidence level (e.g. 0.05)
 #' @param class.stat if TRUE, then the function will return the mean and sd of each class in addition to the intervals
-#' @examples train<-Repetition[[1]][[1]]$Train    # training set is performed to obtain informative genes
-#' @examples  es <- train[1,]    # Gene 1
-#' @examples  y  <- factor(train[18587,])    # Target class
-#' @examples  scores<-from_exp_to_intervals(es, y, alpha = 0.05)
-
+#' @examples # Calculate mPOS for 10 genes
+#' train<-repetition[[1]][[1]]$Train    # training set is performed to obtain informative genes
+#' es <- train[1,]    # Gene 1
+#' y  <- factor(train[18587,])    # Target class
+#' from_exp_to_intervals(es, y, alpha = 0.05)
+#'
+#'
+#' # Calculate mPOS for 10 genes
+#' @examples  L = 10    # assign number of genes
+#' scores <- vector(length = L)    # create an empty vector of a certain length
+#' for(i in 1:L){
+#' es<-train[i,]
+#' y<-factor(train[18587,])
+#' Output<-from_exp_to_intervals(es, y,alpha = 0.05)
+#' scores[i] <- Output
+#' }
+#' Gene<-1:L
+#' mPOS<-cbind(Gene,scores)    # generate data with 2 columns; genes,and scores
+#' mPOS[1:5,]    #show the proportional overlapping scores for the first 5 features
+#' @export
 from_exp_to_intervals <- function(es, y, alpha = 0.05, class.stat = FALSE){
 
   # setup the whole futures ...
 
 
-  cat('The class labels have been mapped as follows: \n')
-  message(paste0(levels(y), ' ==> ', 1:length(levels(y)), '\n'))
+  #cat('The class labels have been mapped as follows: \n')
+  #message(paste0(levels(y), ' ==> ', 1:length(levels(y)), '\n'))
 
   y = factor(y, levels = levels(y), labels = 1:length(levels(y)))
 
   No.class = length(levels(y))
-  message(paste0('Calculating the core intervals for ', No.class, ' classes ...'))
+  #message(paste0('Calculating the core intervals for ', No.class, ' classes ...'))
 
   DT = tibble::tibble(es, y)
   # get mu, sd, min and max core interval
@@ -148,7 +163,7 @@ from_exp_to_intervals <- function(es, y, alpha = 0.05, class.stat = FALSE){
 
   Prop.Class_c<-B1*B2* B3
 
-  message(paste0('Calculating the extended POS scores'))
+  message(paste0('Calculating the mPOS scores'))
 
   # EPOS
   mPOS<-2*(Avg.two.ways.length/Length.totalCL)*(Avg.two.ways.samples/length.non.outliers)*Prop.Class_m_n+
