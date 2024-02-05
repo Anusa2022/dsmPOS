@@ -10,7 +10,7 @@
 #' @examples target<-factor(Breast[18587, ])
 #' @examples  my_data<-rbind(std_genes,target) # standardized data
 #' @examples iteration <- f_K_fold(my_data, folds=5, seed = 1)
-
+#' @export
 f_K_fold <- function(my_data, folds, seed){
   n = ncol(my_data)
   nobs_folds = ipred::kfoldcv(folds,n)
