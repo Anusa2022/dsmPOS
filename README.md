@@ -54,7 +54,7 @@ following code lines into your R session:
 ``` r
 # required only once per machine!
 if(!require("devtools")) install.packages("devtools")
-devtools::install_github("Anusa2022/ds")
+devtools::install_github("Anusa2022/dsmPOS")
 ```
 
 ## R Dependencies
