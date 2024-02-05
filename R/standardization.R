@@ -6,8 +6,8 @@
 #' @param x Entire features
 #' @examples data(Breast)
 #' @examples Feature <-Breast[1:18586, ]
-#' @examples std_feature<-as.data.frame(apply( Feature,1,standardize))
-#'
+#' @examples std_feature<-as.data.frame(apply(Feature,1,standardize))
+#' @export
 standardize<-function(x){
   z<-(x-mean(x))/sd(x)
   return(z)
