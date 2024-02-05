@@ -21,7 +21,8 @@ the overlap degree between gene expression values based on three class problems.
 A lower score represents the ability of higher discriminative gene that classifies correctly target classes.
 }
 \examples{
- es <- BreastCancer[1,]
- y  <- factor(BreastCancer[18587,])
- from_exp_to_intervals(es, y, alpha = 0.05)
+train<-Repetition[[1]][[1]]$Train    # training set is performed to obtain informative genes
+ es <- train[1,]    # Gene 1
+ y  <- factor(train[18587,])    # Target class
+ scores<-from_exp_to_intervals(es, y, alpha = 0.05)
 }
