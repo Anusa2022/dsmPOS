@@ -6,7 +6,7 @@
 #' @param folds number of folds
 #' @param numRep number of repetitions
 #' @examples repetition<-Iteration(my_data,folds=5, numRep=10)
-
+#' @export
 Iteration<-function(my_data,folds,numRep){
   list_Iteration<-list()
   for (r in 1:numRep){
