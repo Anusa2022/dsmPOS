@@ -8,10 +8,11 @@
 #' @param y a factor of the class labels
 #' @param alpha the confidence level (e.g. 0.05)
 #' @param class.stat if TRUE, then the function will return the mean and sd of each class in addition to the intervals
-#'
-#' @examples  es <- BreastCancer[1,]
-#' @examples  y  <- factor(BreastCancer[18587,])
-#' @examples  from_exp_to_intervals(es, y, alpha = 0.05)
+#' @examples train<-Repetition[[1]][[1]]$Train    # training set is performed to obtain informative genes
+#' @examples  es <- train[1,]    # Gene 1
+#' @examples  y  <- factor(train[18587,])    # Target class
+#' @examples  scores<-from_exp_to_intervals(es, y, alpha = 0.05)
+
 from_exp_to_intervals <- function(es, y, alpha = 0.05, class.stat = FALSE){
 
   # setup the whole futures ...
@@ -149,11 +150,9 @@ from_exp_to_intervals <- function(es, y, alpha = 0.05, class.stat = FALSE){
 
   message(paste0('Calculating the extended POS scores'))
 
-  # mPOS
+  # EPOS
   mPOS<-2*(Avg.two.ways.length/Length.totalCL)*(Avg.two.ways.samples/length.non.outliers)*Prop.Class_m_n+
     3*(Length_C1C2C3/Length.totalCL)*(V_1_2_3_C1C2C3/length.non.outliers)*Prop.Class_c
-
-
 
   return(mPOS)
 }
