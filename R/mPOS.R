@@ -175,7 +175,7 @@ from_exp_to_intervals <- function(es, y, alpha = 0.05, class.stat = FALSE){
 
   message(paste0('Calculating the mPOS scores'))
 
-  # EPOS
+  # mPOS
   mPOS<-2*(Avg.two.ways.length/Length.totalCL)*(Avg.two.ways.samples/length.non.outliers)*Prop.Class_m_n+
     3*(Length_C1C2C3/Length.totalCL)*(V_1_2_3_C1C2C3/length.non.outliers)*Prop.Class_c
 
