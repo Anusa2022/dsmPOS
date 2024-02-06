@@ -105,16 +105,11 @@ iteration <- f_K_fold(my_data, folds=5, seed = 1)
 # generate 10 repetitions
 repetition<-Iteration(my_data,folds=5, numRep=10)
 
-# calculate multiple proportional overlapping scores (mPOS) for the first gene
-train<-repetition[[1]][[1]]$Train     # take training set of the first repetition
-es <- train[1,]    # Gene 1
-y  <- factor(train[18587,])     # target class
-scores<-from_exp_to_intervals(es, y, alpha = 0.05)
-
 # calculate multiple proportional overlapping scores (mPOS) for the first 10 genes
 L = 10    # assign number of genes
 scores <- vector(length = L)     # create an empty vector of a certain length
 for(i in 1:L){
+train<-repetition[[1]][[1]]$Train
 es<-train[i,]
 y<-factor(train[18587,])
 Output<-from_exp_to_intervals(es, y,alpha = 0.05)
