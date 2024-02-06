@@ -21,7 +21,7 @@
 #' @examples # Calculate mPOS for 10 genes
 #' train<-repetition[[1]][[1]]$Train    # training set is performed to obtain informative genes
 #' es <- train[1,]    # Gene 1
-#' y  <- factor(train[18587,])    # Target class
+#' y  <- factor(train[18587,])    # target class
 #' from_exp_to_intervals(es, y, alpha = 0.05)
 #'
 #'
