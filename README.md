@@ -109,7 +109,7 @@ repetition<-Iteration(my_data,folds=5, numRep=10)
 L = 10    # assign number of genes
 scores <- vector(length = L)     # create an empty vector of a certain length
 for(i in 1:L){
-train<-repetition[[1]][[1]]$Train
+train<-repetition[[1]][[1]]$Train     # take training set of the first repetition
 es<-train[i,]
 y<-factor(train[18587,])
 Output<-from_exp_to_intervals(es, y,alpha = 0.05)
