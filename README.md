@@ -80,7 +80,7 @@ Get started with loading a few data sets by running the following:
 
 ``` r
 # load the package into your R session
-require(3cPOS)
+require(mPOS)
 
 # load data of Breast cancer
 data(Breast)
