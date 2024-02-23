@@ -7,7 +7,7 @@ Anusa
 
 ## By \[Anusa Suwanwong\]
 
-The `3cPOS` is an R package containing data examples and helpful tools
+The `mPOS` is an R package containing data examples and helpful tools
 for a novel feature selection technique.
 
 - [Overview](#overview)
@@ -27,7 +27,7 @@ genes. The functions “standardize”, “f_K\_fold”, and “iteration” per
 normalization, k-fold cross validation, and repetition, respectively. In
 addition, the function “from_exp_to_intervals” is used to calculate
 3-class proportional overlapping scores based on three class problems.
-The smaller mPOS scores represent the ability of the higher
+The smaller 3cPOS scores represent the ability of the higher
 discriminating gene to correctly distinguish target classes.
 
 # System Requirements
@@ -35,11 +35,11 @@ discriminating gene to correctly distinguish target classes.
 ## Hardware requirements
 
 Most common devices should have no trouble installing and using the
-`3cPOS` R package.
+`mPOS` R package.
 
 ## Software requirements
 
-The `3cPOS` R package is supported for *Windows*, and *macOS*. The
+The `mPOS` R package is supported for *Windows*, and *macOS*. The
 package has been tested in R under the following systems: + macOS:
 Moterey 10.14.6 (R 4.2.3) + Windows: 10 (R 3.6.3)
 
@@ -49,7 +49,7 @@ The `mPOS` R package includes a variety of *data examples*, and *R
 package dependencies* that can facilitate selecting informative genes
 without any restriction.
 
-The easiest way to install the `3cPOS` R package is by running the
+The easiest way to install the `mPOS` R package is by running the
 following code lines into your R session:
 
 ``` r
@@ -116,8 +116,8 @@ Output<-from_exp_to_intervals(es, y,alpha = 0.05)
 scores[i] <- Output
 }
 Gene<-1:L
-3cPOS<-cbind(Gene,scores)     # provide results with 2 columns; genes,and scores
-3cPOS[1:5,]     #show the multiple proportional overlapping scores for the first 5 genes
+mPOS<-cbind(Gene,scores)     # provide results with 2 columns; genes,and scores
+mPOS[1:5,]     #show the multiple proportional overlapping scores for the first 5 genes
 ```
 
 # License
