@@ -1,6 +1,6 @@
-#' Calculate Multiple Proportional Scores (mPOS)
+#' Calculate 3-class Proportional Overlapping Scores (3cPOS)
 #'
-#' mPOS calculates the proportional overlapping scores of the given genes. This score measures
+#' 3cPOS calculates the 3-class proportional overlapping scores of the given genes. This score measures
 #' the overlap degree between gene expression values based on three class problems.
 #' A lower score represents the ability of higher discriminative gene that classifies correctly target classes.
 #'
@@ -9,23 +9,23 @@
 #' @param alpha the confidence level (e.g. 0.05)
 #' @param class.stat if TRUE, then the function will return the mean and sd of each class in addition to the intervals
 #'
-#' @details For each gene, mPOS analyses the two-way and three-way overlapping degree of a gene to measure
+#' @details For each gene, 3cPOS analyses the two-way and three-way overlapping degree of a gene to measure
 #' the informative gene scores across three class problems. For the two-way overlapping degree,three pairs of three-class problems
 #' are taken into account by three factors: the length of the two-way overlapping region, the number of two-way overlapping samples,
 #' and the proportion of the two classes’ contribution to the two-way overlapping samples. For the three-way overlapping degree,
 #' the length of overlapping regions involving all three class problems, the number of three-way overlapping samples,
 #' and the ratio of each class’s contribution to the three-way overlapping samples are utilized to consider the overlap.
 #'
-#' @return A vector of length P, number of genes, for mPOS measures of all genes.
+#' @return A vector of length P, number of genes, for 3cPOS measures of all genes.
 #'
-#' @examples # Calculate mPOS for 10 genes
+#' @examples # Calculate 3cPOS for 10 genes
 #' train<-repetition[[1]][[1]]$Train    # training set is performed to obtain informative genes
 #' es <- train[1,]    # Gene 1
 #' y  <- factor(train[18587,])    # target class
 #' from_exp_to_intervals(es, y, alpha = 0.05)
 #'
 #'
-#' # Calculate mPOS for 10 genes
+#' # Calculate 3cPOS for 10 genes
 #' @examples  L = 10    # assign number of genes
 #' scores <- vector(length = L)    # create an empty vector of a certain length
 #' for(i in 1:L){
@@ -181,3 +181,4 @@ from_exp_to_intervals <- function(es, y, alpha = 0.05, class.stat = FALSE){
 
   return(mPOS)
 }
+
