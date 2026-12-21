@@ -8,7 +8,7 @@ Anusa
 ## By \[Anusa Suwanwong\]
 
 The `mPOS` is an R package containing data examples and helpful tools
-for a novel feature selection technique.
+for implementing a novel feature selection technique; 3-class Proportional Overlapping Scores (3cPOS).
 
 - [Overview](#overview)
 - [System Requirements](#system-requirements)
@@ -65,7 +65,7 @@ install the most recent R version [from
 here](https://cloud.r-project.org/) if your device does indeed have an
 older version of R installed.
 
-Installing the `3cPOS` R package will automatically install the following
+Installing the `mPOS` R package will automatically install the following
 dependencies:
 
     base
