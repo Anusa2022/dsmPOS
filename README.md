@@ -25,8 +25,8 @@ a feature selection technique. The data sets “Breast” and “Leukaemia”
 are some examples to apply with our function to produce informative
 genes. The functions “standardize”, “f_K\_fold”, and “iteration” perform
 normalization, k-fold cross validation, and repetition, respectively. In
-addition, the function “from_exp_to_intervals” is used to calculate
-3-class proportional overlapping scores based on three class problems.
+addition, the function “from_exp_to_intervals” is used to calculate the
+3-class Proportional Overlapping Scores based on three class problems.
 The smaller 3cPOS scores represent the ability of the higher
 discriminating gene to correctly distinguish target classes.
 
