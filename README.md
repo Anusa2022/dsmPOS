@@ -97,7 +97,6 @@ Feature <-Breast[1:18586, ]
 std_feature<-as.data.frame(apply(Feature,1,standardize))
 std_genes<-t(std_feature)     # transpose the data frame
 target<-factor(Breast[18587, ])
-my_data<-rbind(std_genes,target)     # data that is standardized 
 
 # calculate the 3-class proportional overlapping scores (3cPOS) for the first 10 genes
 L = 10    # assign number of genes
