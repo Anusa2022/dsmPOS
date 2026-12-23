@@ -74,7 +74,7 @@ dependencies:
     stats
     tidyverse
 
-# Testing the Package
+# Implementing 3cPOS method
 
 Get started with loading a few data sets by running the following:
 
