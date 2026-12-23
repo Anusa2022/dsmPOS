@@ -20,11 +20,14 @@ for implementing a novel feature selection technique; 3-class Proportional Overl
 
 # Overview
 
-This R package provides a comprehensive suite of datasets and functions designed to implement 
-the 3-Class Proportional Overlapping Scores (3cPOS) method for feature selection. 
-It includes benchmark transcriptomic datasets, notably Breast and Leukaemia, to demonstrate the identification of informative biomarkers. 
-Key utility functions—standardize, f_K_fold, and iteration—facilitate data normalization, k-fold cross-validation, and repeated experimental resampling, respectively. Furthermore, the core function from_exp_to_intervals computes 3cPOS values tailored for three-class classification problems, 
-wherein lower scores signify superior discriminative power in distinguishing among target classes.
+This R package provides a comprehensive suite of datasets and functions designed to 
+implement the 3-Class Proportional Overlapping Scores (3cPOS) methodology for gene selection. 
+It includes benchmark transcriptomic datasets, notably Breast and Leukaemia, 
+to demonstrate the identification of informative biomarkers. 
+The core function, from_exp_to_intervals, computes 3cPOS values tailored for three-class classification problems, 
+wherein lower scores signify superior discriminative power in distinguishing among target classes. 
+Additionally, key utility functions—standardize, f_K_fold, and iteration—facilitate data normalization, 
+k-fold cross-validation, and repeated experimental resampling, respectively.
 
 # System Requirements
 
