@@ -103,7 +103,7 @@ L = 10    # assign number of genes
 scores <- vector(length = L)     # create an empty vector of a certain length
 for(i in 1:L){
 es<-std_genes[i,] # Features/Genes
-y<-factor(train[18587,])     # target class
+y<-target    # target class
 Output<-from_exp_to_intervals(es, y,alpha = 0.05)
 scores[i] <- Output
 }
