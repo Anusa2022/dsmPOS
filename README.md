@@ -123,3 +123,15 @@ mPOS[1:5,]     #show the multiple proportional overlapping scores for the first 
 # License
 
 # Contact
+## Contact and Support
+
+The 3cPOS algorithm was developed through a research collaboration at the University of Essex, United Kingdom.
+
+For bug reports, feature requests, and technical questions regarding the implementation or use of the 3cPOS algorithm, please open an Issue in this GitHub repository.
+
+For academic enquiries or further information about the methodology, please contact the authors:
+
+- **Dr. Anusa Suwanwong** – anusa.s@pnu.ac.th
+- **Dr. Osama Mahmoud** – O.Mahmoud@uea.ac.uk
+
+We welcome feedback, suggestions, and research collaborations related to the application and further development of the 3cPOS algorithm.
