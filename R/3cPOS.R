@@ -19,18 +19,19 @@
 #' @return A vector of length P, number of genes, for 3cPOS measures of all genes.
 #'
 #' @examples # Calculate 3cPOS for 10 genes
-#' train<-repetition[[1]][[1]]$Train    # training set is performed to obtain informative genes
-#' es <- train[1,]    # Gene 1
-#' y  <- factor(train[18587,])    # target class
-#' from_exp_to_intervals(es, y, alpha = 0.05)
+#' data(Breast)
+#' Feature <-Breast[1:18586, ]
+#' std_feature<-as.data.frame(apply(Feature,1,standardize))
+#' std_genes<-t(std_feature)     # transpose the data frame
+#' target<-factor(Breast[18587, ])
 #'
 #'
 #' # Calculate 3cPOS for 10 genes
 #' @examples  L = 10    # assign number of genes
 #' scores <- vector(length = L)    # create an empty vector of a certain length
 #' for(i in 1:L){
-#' es<-train[i,]
-#' y<-factor(train[18587,])
+#' es<-std_genes[i,]
+#' y<-target
 #' Output<-from_exp_to_intervals(es, y,alpha = 0.05)
 #' scores[i] <- Output
 #' }
