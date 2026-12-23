@@ -122,8 +122,7 @@ mPOS[1:5,]     #show the multiple proportional overlapping scores for the first 
 
 # License
 
-# Contact
-## Contact and Support
+# Contact and Support
 
 The 3cPOS algorithm was developed through a research collaboration at the University of Essex, United Kingdom.
 
