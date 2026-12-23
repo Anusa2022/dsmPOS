@@ -95,32 +95,23 @@ help(Breast)
 data(Breast)
 Feature <-Breast[1:18586, ]
 std_feature<-as.data.frame(apply(Feature,1,standardize))
-
-# split normalized data into training and testing set by 5-fold cross validation
 std_genes<-t(std_feature)     # transpose the data frame
 target<-factor(Breast[18587, ])
 my_data<-rbind(std_genes,target)     # data that is standardized 
-iteration <- f_K_fold(my_data, folds=5, seed = 1)
 
-# generate 10 repetitions
-repetition<-Iteration(my_data,folds=5, numRep=10)
-
-# calculate multiple proportional overlapping scores (3cPOS) for the first 10 genes
+# calculate the 3-class proportional overlapping scores (3cPOS) for the first 10 genes
 L = 10    # assign number of genes
 scores <- vector(length = L)     # create an empty vector of a certain length
 for(i in 1:L){
-train<-repetition[[1]][[1]]$Train     # take training set of the first repetition
-es<-train[i,]
+es<-std_genes[i,] # Features/Genes
 y<-factor(train[18587,])     # target class
 Output<-from_exp_to_intervals(es, y,alpha = 0.05)
 scores[i] <- Output
 }
 Gene<-1:L
 mPOS<-cbind(Gene,scores)     # provide results with 2 columns; genes,and scores
-mPOS[1:5,]     #show the multiple proportional overlapping scores for the first 5 genes
+mPOS[1:5,]     #show 3cPOS scores for the first 5 genes
 ```
-
-# License
 
 # Contact and Support
 
