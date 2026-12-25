@@ -4,6 +4,7 @@ Anusa
 2024-02-02
 
 # 3-class Proportional Overlapping Scores (3cPOS)
+[![DOI](https://zenodo.org/badge/github/751420932.svg)](https://doi.org/10.5281/zenodo.25620324)
 
 ## By \[Anusa Suwanwong\]
 
